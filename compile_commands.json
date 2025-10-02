@@ -1,0 +1,8 @@
+[
+    {
+        "command": "c:/Users/amber/gcc/bin/g++.exe -o src/main.o -c -DPLATFORMIO=60116 -Iinclude -Isrc src/main.cpp",
+        "directory": "C:/Projects/Arduino/TestLabSoft",
+        "file": "src/main.cpp",
+        "output": ".pio/build/native/src/main.o"
+    }
+]
